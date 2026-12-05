@@ -15,7 +15,7 @@ services:
     id: G-48B3KSLBJ0
 
 #=======================================#
-# OINK 1.5.1 theme module
+# OINK v1.9.0 theme module
 #=======================================#
 module:
   proxy: direct
@@ -186,7 +186,7 @@ params:
   ui:
     compare: true
     preset: paper
-    preset_menu: [paper, slate, ink, terminal]
+    preset_menu: [paper, slate, github, ink, news, terminal]
     shell_types: [docs, customizer]
     quick_links: [docs, customizer]
     typography: system
