@@ -15,7 +15,7 @@ services:
     id: G-48B3KSLBJ0
 
 #=======================================#
-# OINK v1.9.0 theme module
+# OINK v1.9.1 theme module
 #=======================================#
 module:
   proxy: direct

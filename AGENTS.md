@@ -5,7 +5,7 @@ for Capslock Enhancement. It uses Hugo Extended and the OINK theme.
 
 ## OINK build baseline
 
-As of 2026-12-05, this site uses OINK v1.9.0, Go 1.27.4, and standard Hugo
+As of 2026-12-12, this site uses OINK v1.9.1, Go 1.27.4, and standard Hugo
 (tested on Hugo 0.170+, plain CSS, no Sass compiler).
 Keep CI and local builds on this baseline. Do not enable `--panicOnWarning`
 or `HUGO_PANICONWARNING`; keep warnings visible and review them.
